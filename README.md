@@ -2,8 +2,6 @@
 
 Program untuk **menghitung jumlah punggung buku di rak perpustakaan** dari foto atau kamera langsung, dengan computer vision. Fokus proyek ini adalah membandingkan beberapa pendekatan yang **tidak membutuhkan data training**, lalu melihat sejauh mana batasnya.
 
-> Nama, mata kuliah, dan dosen: *(isi sendiri)*
-
 ## Metode yang tersedia
 
 | Metode | Perlu training? | Cara kerja singkat |
