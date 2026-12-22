@@ -1,0 +1,41 @@
+# ============================================================
+# Book Counter - dependensi Python
+# Instal dengan:  pip install -r requirements.txt
+# ============================================================
+
+# --- Wajib untuk semua metode ---
+opencv-python>=4.8.0
+numpy>=1.24.0
+scipy>=1.10.0
+
+# --- Untuk metode: yolo, yoloworld, yoloworld-sam, seg ---
+# (otomatis ikut memasang PyTorch, ukurannya besar sekitar 1-2 GB)
+ultralytics>=8.3.0
+
+# --- Opsional: PyTorch dengan GPU NVIDIA ---
+# Jika punya GPU, pasang PyTorch versi CUDA LEBIH DULU dari pytorch.org
+# (menu "Get Started"), baru jalankan pip install -r requirements.txt.
+# Tanpa GPU, program tetap jalan di CPU tetapi lebih lambat.
+
+# --- Opsional: dibutuhkan YOLO-World untuk memahami teks prompt ---
+# Biasanya ultralytics memasangnya otomatis saat pertama kali dijalankan.
+# Jika muncul error soal "clip", hapus tanda # di baris bawah (perlu Git terpasang):
+# git+https://github.com/ultralytics/CLIP.git
+
+
+# ============================================================
+# MODEL AI (bobot .pt) - TIDAK dipasang lewat pip
+# ============================================================
+# Terunduh OTOMATIS oleh ultralytics saat pertama kali dipakai
+# (butuh internet pada run pertama), lalu disimpan sehingga
+# run berikutnya bisa offline.
+#
+#   Metode            Model                  Ukuran (kira-kira)
+#   ----------------  ---------------------  ------------------
+#   yoloworld         yolov8s-worldv2.pt     puluhan MB
+#   yoloworld-sam     yolov8s-worldv2.pt     puluhan MB
+#                     + mobile_sam.pt        ~40 MB (default)
+#                     atau sam_b.pt          ~375 MB (--sam-weights sam_b.pt)
+#   yolo (COCO)       yolo11s.pt             puluhan MB
+#   yolo / seg        best.pt                hasil training milikmu sendiri
+#   edge              (tidak butuh model)    -
